@@ -25,7 +25,7 @@
 
 <div align="center">
 
-![GitHub 统计](https://github-stats-extended.vercel.app/api?username=jiangdongzhi4869&show_icons=true&hide_title=true&hide_border=true&hide_rank=true&theme=transparent&locale=cn)
-![连续贡献](https://streak-stats.demolab.com/?user=jiangdongzhi4869&hide_border=true&theme=transparent&locale=zh)
+<img src="https://github-stats-extended.vercel.app/api?username=jiangdongzhi4869&amp;show_icons=true&amp;hide_title=true&amp;hide_border=true&amp;hide_rank=true&amp;theme=transparent&amp;locale=cn" alt="GitHub 统计" width="46%">
+<img src="https://streak-stats.demolab.com/?user=jiangdongzhi4869&amp;hide_border=true&amp;theme=transparent&amp;locale=zh" alt="连续贡献" width="46%">
 
 </div>
