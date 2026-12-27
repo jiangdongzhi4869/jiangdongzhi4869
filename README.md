@@ -10,8 +10,7 @@
 ![Android](https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-
-![访问量](https://komarev.com/ghpvc/?username=jiangdongzhi4869&label=%E8%AE%BF%E9%97%AE%E9%87%8F&color=0e75b6&style=flat-square)
+![访问量](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Fjiangdongzhi4869&label=%E8%AE%BF%E9%97%AE%E9%87%8F&countColor=%230e75b6&style=flat-square)
 
 </div>
 
