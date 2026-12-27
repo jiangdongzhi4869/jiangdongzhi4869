@@ -11,6 +11,8 @@
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
+![Profile views](https://komarev.com/ghpvc/?username=jiangdongzhi4869&label=Profile%20views&color=0e75b6&style=flat-square)
+
 </div>
 
 ---
@@ -24,6 +26,7 @@
 
 <div align="center">
 
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jiangdongzhi4869&theme=transparent)
 ![GitHub Streak](https://streak-stats.demolab.com/?user=jiangdongzhi4869&hide_border=true&theme=transparent)
 
 </div>
